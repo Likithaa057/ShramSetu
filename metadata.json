@@ -1,0 +1,6 @@
+{
+  "name": "ShramSetu",
+  "description": "Your Work. Your Records. Your Rights. A multilingual, voice-first employment documentation and wage transparency platform for informal workers in India.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
