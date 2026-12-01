@@ -2,7 +2,7 @@
 
 **Tagline:** *Your Work. Your Records. Your Rights.*
 
-A multilingual, voice-first employment documentation and wage transparency platform for informal and daily-wage workers in India. Built for the **Scaler × Wispr Hackathon Round 2**.
+A multilingual, voice-first employment documentation and wage transparency platform for informal and daily-wage workers in India.
 
 ## Live Demo
 
